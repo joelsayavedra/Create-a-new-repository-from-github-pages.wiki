@@ -1,2 +1,2 @@
 - a
-- [page 1](page-1.md)
+- [page 1](page-1)
